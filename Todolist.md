@@ -2,6 +2,6 @@
 - web interface of server stored stats with sqlite
 - discord bot 
 - irc bot fix or removal
-- localhost exclusion for HTTP geolocation 
+- handle missing geolocation data
 - more efficent geolocation parsing (than this: https://pastebin.com/yY1GE3TX) for special characters
 
