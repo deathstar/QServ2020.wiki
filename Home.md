@@ -32,7 +32,7 @@
 
 **WINDOWS**
 
-- A windows version of QServ is available upon request
+- install make: http://gnuwin32.sourceforge.net/packages/make.htm
 
 ## Compilation Process
 
