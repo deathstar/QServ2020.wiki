@@ -1,9 +1,13 @@
-## Precompiled Binaries
+## Setting up your server
 
 **MAC OSX/LINUX**
-- there are mac and linux binaries included in the bins folder
+- there are mac and linux binaries included in the QServ2020-main/bins folder
 
 - simply move them to the root QServ2020-main directory so QServ can access the config folder
+
+- execute `sudo su; chmod -R 777 config` to give QServ access to server-init.cfg, flagruns.cfg, modifier.cfg, users.cfg and use_http_geo.cfg. That way QServ can properly read and write to those files which is necessary for a lot of features and configurations to function correctly
+
+- forward ports 28785 (starting port) and 28786 (ending port) using TCP and UDP to the internal IP address of the server computer. If you wish to run multiple game servers, or run the game server on a different port, change the serverport in config/server-init.cfg
 
 - you can start a QServ server from the command line by executing `./qserv`
 
