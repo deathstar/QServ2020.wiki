@@ -3,5 +3,5 @@
 - discord bot 
 - irc bot fix or removal
 - localhost exclusion for HTTP geolocation 
-- more efficent parsing (than this: https://pastebin.com/yY1GE3TX) for special characters
+- more efficent geolocation parsing (than this: https://pastebin.com/yY1GE3TX) for special characters
 
