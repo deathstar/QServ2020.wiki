@@ -1,4 +1,3 @@
-# ![](https://cdn0.iconfinder.com/data/icons/HDRV/32/Grey_Server_B.png) How-to
 Commands can be created in mod/QCom.cpp & mod/QCom.h. First, you must declare the command in mod/QCom.cpp using ncommand, formatted according to the command format below. Then, you can use QSERV_CALLBACK to call on your command like in the example below. You will also need to declare your command in QCom.h otherwise it won't compile. You can also reference other commands if you need help figuring out how to do certain things.
 
 ## Command format 
