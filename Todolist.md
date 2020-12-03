@@ -1,4 +1,3 @@
-# Todo
 - server stored stats with sqlite (totalfrags, accuracy, etc)
 - web interface of server stored stats with sqlite
 - discord bot 
