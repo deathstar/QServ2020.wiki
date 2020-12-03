@@ -1,5 +1,3 @@
-## Setting up your server
-
 **MAC OSX/LINUX**
 - there are mac and linux binaries included in the QServ2020-main/bins folder
 
