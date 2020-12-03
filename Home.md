@@ -32,7 +32,9 @@
 
 **WINDOWS**
 
-- install make: http://gnuwin32.sourceforge.net/packages/make.htm
+- install make: http://gnuwin32.sourceforge.net/downlinks/make.php
+
+- follow instructions from section 34.2: "Update your PATH" on this website: http://stat545.com/make-windows.html
 
 ## Compilation Process
 
