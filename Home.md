@@ -7,7 +7,7 @@
 
 - you can start a QServ server from the command line by executing `./qserv`
 
-- if you wish to run the server in the background, and have the log output to nohup.out, execute `nohup ./qserv &` instead
+- if you wish to run the server in the background, and have the log output to nohup.out, execute `nohup ./qserv &` 
 
 **Windows**
 - currently, there are no Windows binaries for QServ2020
