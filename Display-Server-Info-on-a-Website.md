@@ -1,4 +1,4 @@
-Here is a way of using sauertracker.net to display information about a server on a website. 
+Here is a way of using sauertracker.net to display information about a server on a website. "<?php echo $_SERVER['REMOTE_ADDR']; ?" gets the external dynamic IP of the machine the website is on (you can replace it with the Sauerbraten server IP if it is static, or hosted elsewhere), and 12345 is the serverport. 
 
 ```
 <div class="serverinfo"></div>
