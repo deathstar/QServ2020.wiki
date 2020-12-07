@@ -10,4 +10,4 @@ FEATURES
 CONTRIBUTE
 ----------
 
-If you feel like you can contribute to this project, please contact DeathStar by email: gscottmalibu@gmail.com. You can take a look at the todolist and maybe even come up with some features of your own. Right now a major contributor is [BudSpencer](https://github.com/budspencer1) who helps with the Windows version of QServ. 
+If you feel like you can contribute to this project, please contact DeathStar by email: gscottmalibu@gmail.com. You can take a look at the todolist and maybe even come up with some features of your own. 
