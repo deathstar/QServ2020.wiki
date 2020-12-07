@@ -12,7 +12,7 @@
 - if you wish to run the server in the background, and have the log output to nohup.out, execute `nohup ./qserv &` 
 
 **Windows**
-- currently, there are no Windows binaries for QServ2020
+- currently, there are no Windows binaries for QServ2020, but they should be available soon
 
 
 ## Compilation Requirements 
@@ -46,6 +46,6 @@
 
 **WINDOWS**
 
-- You can compile with make for windows using this makefile: https://github.com/budspencer1/QServWindows/blob/master/src/Makefile_Windows.mak
+- You can attempt to compile with make for windows using this makefile, the recommended method is cross-compiling: https://github.com/budspencer1/QServWindows/blob/master/src/Makefile_Windows.mak
 
 
