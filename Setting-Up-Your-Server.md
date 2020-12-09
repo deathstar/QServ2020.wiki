@@ -3,6 +3,8 @@
 
 - simply move them to the root QServ2020-main directory so QServ can access the config folder
 
+- configure server attributes in config/server-init.cfg
+
 - execute `sudo su; chmod -R 777 config` to give QServ access to server-init.cfg, flagruns.cfg, modifier.cfg, and users.cfg. That way QServ can properly read and write to those files which is necessary for a lot of features and configurations to function correctly
 
 - forward ports 28785 (starting port) and 28786 (ending port) using TCP and UDP to the internal IP address of the server computer. If you wish to run multiple game servers, or run the game server on a different port, change the serverport in config/server-init.cfg
